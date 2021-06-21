@@ -37,6 +37,19 @@ Requires 8 FE/t.
 Prevents storage of all stack-able items.
 Stores 8x items per slot, on top of multiplier for Dank Storage.
 
+## Recursive Unit
+
+Requires a unit from the Storage Capacity Line.
+Adds 6 Complexity to the Storage Category.
+Allows storage of Customizable Backpacks inside.
+Disallows storage of non-Customizable Backpacks inside.
+Removes 24 Item slots.
+
+Maximum Complexity for contained Customizable Backpacks is 75% of the tiers normal complexity, rounding down.
+Contained Customizable Backpacks provide their functionality to parent backpack.
+
+Open Contained Customizable Backpacks by clicking mouse button 3, customizable via options.
+
 ## Cubed Energy Unit
 
 Adds 1 Complexity to the Storage Category.
